@@ -59,16 +59,36 @@ Competition data and Kaggle API credentials are not included in this repository.
 
 | Model | Main change | Public | Private |
 |---|---|---|---|
-| U15 | Candidate pool + single LambdaRank ranker | 0.15826 | — |
-| U29 | Ranker ensemble (20 models) | 0.16455 | — |
-| U31 | xendcg/binary × two capacities | 0.16945 | — |
-| U34 | Long-tail KNN candidates + KNN features | 0.17145 | — |
-| U37 | History similarity + within-user z-scores | 0.17361 | — |
-| U45 | MultiVAE extra candidates | — | 0.19589 |
+| U15 | Candidate pool + single LambdaRank ranker | 0.15826 | 0.16976 |
+| U29 | Ranker ensemble (20 models) | 0.16455 | 0.17785 |
+| U31 | xendcg/binary × two capacities | 0.16945 | 0.18537 |
+| U34 | Long-tail KNN candidates + KNN features | 0.17145 | 0.19159 |
+| U37 | History similarity + within-user z-scores | 0.17361 | 0.19253 |
+| U45 | MultiVAE extra candidates | 0.17234 | 0.19589 |
 | U46 | Session-vote ranker blend (0.75) | 0.17791 | 0.19644 |
 | U50 | Session ranker weight 1.0 | 0.17827 | 0.19780 |
 | U49_25 | Top-100 second-stage reranker, 25% | **0.18084** | 0.19834 |
 | **U49_50** | Top-100 second-stage reranker, 50% | 0.17869 | **0.19908** |
+
+Other submissions (notebooks not included in this repository):
+
+| Submission | Public | Private |
+|---|---|---|
+| U16 | 0.15625 | 0.17147 |
+| U17 | 0.15513 | 0.17231 |
+| U20 | 0.15480 | 0.17477 |
+| U22 | 0.14655 | 0.15938 |
+| U23 | 0.11954 | 0.12400 |
+| U25 | 0.15562 | 0.17527 |
+| U27 (original) | 0.15785 | 0.18080 |
+| U27 (re-implementation) | 0.15615 | 0.16959 |
+| U30 | 0.16364 | 0.18309 |
+| U32 | 0.16953 | 0.18341 |
+| U33 | 0.16613 | 0.18755 |
+| Rank fusion of U29–U33 | 0.16963 | 0.18572 |
+| U35 | 0.17177 | 0.19044 |
+
+Public and private scores ranked the submissions in almost the same order, so improvements on the public leaderboard carried over to the private leaderboard.
 
 Standalone models on the 80→100% window (NDCG@20): B0 0.174, EASE 0.155–0.159, ItemKNN 0.125–0.134, SASRec 0.093–0.102, BERT4Rec 0.101. The sequential neural models scored below the item-based baselines, so they were not used as features.
 
